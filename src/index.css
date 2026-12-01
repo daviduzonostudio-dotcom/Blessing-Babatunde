@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-body text-slate-200 antialiased;
+  }
+
+  ::selection {
+    @apply bg-primary text-white;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-medium tracking-wide transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary-light hover:shadow-[0_0_32px_rgba(75,29,255,0.45)];
+  }
+
+  .btn-accent {
+    @apply btn bg-accent text-white hover:bg-accent-light hover:shadow-[0_0_32px_rgba(247,120,11,0.4)];
+  }
+
+  .btn-outline {
+    @apply btn border border-white/25 text-white hover:border-accent hover:text-accent;
+  }
+
+  .section-label {
+    @apply mb-3 inline-flex items-center gap-2 font-display text-xs font-medium uppercase tracking-[0.25em] text-accent;
+  }
+
+  .card {
+    @apply rounded-2xl border border-white/10 bg-surface-raised/80 transition-colors duration-300;
+  }
+}
